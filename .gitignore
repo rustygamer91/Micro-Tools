@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Agent-specific generated files
+agents/*/puzzles_*.csv
+agents/*/*.pdf
+
+# Keep curated sample
+!agents/word-search-creator/custom_tech_puzzles.csv

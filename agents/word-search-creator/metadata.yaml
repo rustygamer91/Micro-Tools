@@ -1,0 +1,37 @@
+name: "Word Search Creator"
+slug: "word-search-creator"
+status: "working"
+category: "puzzle_automation"
+
+who_it_serves:
+  - "KDP / Book Bolt publishers creating word search books"
+  - "My own workflow for building themed word search interiors quickly"
+
+primary_user_story: >
+  As someone who publishes word search books, I want a faster way to generate
+  clean puzzles from word lists so I can focus on themes and quality instead of
+  manually building grids.
+
+problem:
+  - "Manually creating word search puzzles inside tools like Excel or Book Bolt is slow and repetitive."
+  - "Checking for duplicate words, missing words, or layout issues by hand is error-prone."
+  - "Putting together enough puzzles for a full book takes hours of low-leverage work."
+
+outcome:
+  - "Generates consistent word search puzzles from a word list in minutes instead of hours."
+  - "Produces output in a CSV/layout-friendly format that can be imported into Book Bolt or other tools."
+  - "Lets me experiment with more themes and variants because puzzle creation itself is no longer the bottleneck."
+
+tech_stack:
+  - "Cursor IDE"
+  - "GPT-5.1 Thinking"
+  - "CSV-based puzzle template (compatible with Book Bolt / spreadsheet tools)"
+
+links:
+  github_repo: "https://github.com/rustygamer91/word-search-creator"
+  live_page: "https://www.aayushjain.space/agents/word-search-creator" # update when live
+
+notes_for_tone: >
+  Keep the tone very practical. This is a small utility that makes one painful
+  step (building puzzles) much faster and more reliable. No hype, no AI
+  grandstanding.
